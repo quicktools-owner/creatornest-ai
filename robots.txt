@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quicktools-owner.github.io/creatornest-ai/sitemap.xml
